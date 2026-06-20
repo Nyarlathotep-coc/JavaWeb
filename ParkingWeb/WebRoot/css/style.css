@@ -1,0 +1,209 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px 40px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #333;
+}
+
+.nav {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.nav a {
+    display: inline-block;
+    margin: 0 15px;
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.nav a:hover {
+    background-color: #45a049;
+}
+
+form {
+    text-align: center;
+    margin: 20px 0;
+}
+
+form input[type="text"] {
+    padding: 8px;
+    width: 200px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form button {
+    padding: 8px 16px;
+    background-color: #2196F3;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #0b7dda;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+a {
+    color: #2196F3;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+button {
+    cursor: pointer;
+}
+.stats {
+    background-color: #f0f8ff;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+.stats p {
+    display: inline-block;
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+/* ----------------- 新增统计卡片 ----------------- */
+.stats-cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.card {
+    background-color: #e6f7ff;
+    padding: 20px 30px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    margin: 10px;
+    flex: 1 1 200px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+/* ----------------- 高亮未出场 ----------------- */
+table td.status-unchecked {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+/* ----------------- 表格按钮美化 ----------------- */
+table button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #4CAF50;
+    color: #fff;
+    cursor: pointer;
+    margin: 2px;
+}
+
+table button:hover {
+    background-color: #45a049;
+}
+
+/* 删除链接美化 */
+table a.delete-link {
+    color: #f44336;
+    font-weight: bold;
+}
+
+table a.delete-link:hover {
+    text-decoration: underline;
+}
+
+/* ----------------- 快速查询输入框和按钮 ----------------- */
+.search input[type="text"] {
+    padding: 6px 10px;
+    font-size: 16px;
+    width: 180px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+.search button {
+    padding: 6px 12px;
+    background-color: #2196F3;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.search button:hover {
+    background-color: #0b7dda;
+}
+
+/* ----------------- 返回首页按钮 ----------------- */
+a.return-home {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 8px 15px;
+    background-color: #555;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+a.return-home:hover {
+    background-color: #333;
+}
+
+.logout-btn {
+    float: right;            /* 靠右 */
+    padding: 6px 12px;       /* 内边距 */
+    background-color: #f44336; /* 红色按钮 */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: -10px;       /* 微调位置 */
+}
+
+.logout-btn:hover {
+    background-color: #d32f2f;
+}
